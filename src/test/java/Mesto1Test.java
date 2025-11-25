@@ -9,7 +9,7 @@ import static io.restassured.RestAssured.given;
 
 public class Mesto1Test {
 
-    String bearerToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NzU2ZGY3MzY1NDBjMTAwM2QxMTVjYzEiLCJpYXQiOjE3NTY4Mjg4MDEsImV4cCI6MTc1NzQzMzYwMX0.XQENyAxvATqua-7AvacHp_pko6DDA8uQ92Rz51X8HGs";
+    String bearerToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NzU2ZGY3MzY1NDBjMTAwM2QxMTVjYzEiLCJpYXQiOjE3NjQwNzU3NzMsImV4cCI6MTc2NDY4MDU3M30.SKZoranWcea9sBj81d48yn355zbxxI2kljO9ajjZEMU";
 
     @Before
     public void setUp() {
